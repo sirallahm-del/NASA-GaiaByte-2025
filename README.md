@@ -2,7 +2,7 @@
 # GAIABYTE : SOLUTION À L'ÉROSION CÔTIÈRE (NASA Space Apps Challenge)
 
 ## 👤 Équipe & Contexte
-* **Membre(s) :** sirallah
+* **Membre :** sirallah
 * **Challenge :** Coastal Erosion - Louisiana Delta (Défi du NASA Space Apps 2025).
 
 ## 💡 Résumé du Projet
